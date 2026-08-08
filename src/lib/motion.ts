@@ -91,7 +91,7 @@ export function revealOnScroll(
       ease: "expo.out",
       stagger: opts.stagger ?? 0.08,
       scrollTrigger: {
-        trigger: opts.trigger ?? els[0],
+        trigger: opts.trigger ?? els[0]!,
         start: opts.start ?? "top 85%",
       },
     },
@@ -111,7 +111,7 @@ export function clipReveal(target: gsap.DOMTarget, trigger?: Element) {
       scale: 1,
       duration: 1.2,
       ease: "expo.out",
-      scrollTrigger: { trigger: trigger ?? els[0], start: "top 88%" },
+      scrollTrigger: { trigger: trigger ?? els[0]!, start: "top 88%" },
     },
   );
 }
