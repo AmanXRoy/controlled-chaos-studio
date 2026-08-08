@@ -16,14 +16,14 @@ export function Footer() {
       <div className="grid grid-cols-2 gap-y-10 px-5 py-12 sm:px-8 md:grid-cols-4 md:px-10 lg:py-20">
         <div className="col-span-2">
           <p className="display text-[16vw] leading-[0.85] lg:text-[8vw]">
-            AMN
+            AMAN
             <br />
             <span className="outline-type">ROY</span>
           </p>
         </div>
         <div>
           <p className="label">LOCATION</p>
-          <p className="mt-2 font-mono text-sm">KOLKATA, INDIA</p>
+          <p className="mt-2 font-mono text-sm">Ludhiana, Punjab</p>
           <p className="label mt-6">AVAILABILITY</p>
           <p className="mt-2 font-mono text-sm text-acid">OPEN — FULL TIME / CONTRACT</p>
         </div>
@@ -31,9 +31,9 @@ export function Footer() {
           <p className="label">ELSEWHERE</p>
           <ul className="mt-2 space-y-2 font-mono text-sm">
             {[
-              ["GITHUB", "https://github.com/"],
-              ["LINKEDIN", "https://linkedin.com/"],
-              ["EMAIL", "mailto:hello@amnroy.dev"],
+              ["GITHUB", "https://github.com/AmanXRoy"],
+              ["LINKEDIN", "https://in.linkedin.com/in/aman-roy-584069201"],
+              ["EMAIL", "mailto:roya5846@gmail.com"],
             ].map(([label, href]) => (
               <li key={label}>
                 <a
@@ -49,11 +49,6 @@ export function Footer() {
           </ul>
           <p className="label mt-6">© {year}</p>
         </div>
-      </div>
-
-      <div className="flex justify-between border-t border-border px-5 py-4 sm:px-8 md:px-10">
-        <span className="label">BUILT WITH TYPESCRIPT / GSAP / TAILWIND</span>
-        <span className="label">NO TEMPLATES WERE HARMED</span>
       </div>
     </footer>
   );
