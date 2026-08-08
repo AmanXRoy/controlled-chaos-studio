@@ -2,9 +2,9 @@ import { useEffect, useRef } from "react";
 import { magnetize, useGsapScope, splitWords } from "@/lib/motion";
 
 const LINKS = [
-  { label: "EMAIL", href: "mailto:hello@amnroy.dev" },
-  { label: "LINKEDIN", href: "https://linkedin.com/" },
-  { label: "GITHUB", href: "https://github.com/" },
+  { label: "EMAIL", href: "mailto:roya5846@gmail.com" },
+  { label: "LINKEDIN", href: "https://in.linkedin.com/in/aman-roy-584069201" },
+  { label: "GITHUB", href: "https://github.com/AmanXRoy" },
   { label: "RESUME", href: "/resume.pdf" },
 ];
 

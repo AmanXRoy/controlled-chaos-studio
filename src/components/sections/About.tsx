@@ -75,24 +75,6 @@ export function About() {
             </div>
           </div>
         </div>
-
-        <ul className="mt-16 grid grid-cols-2 border-t border-border lg:grid-cols-4">
-          {[
-            ["01", "ANGULAR AT SCALE"],
-            ["02", "DESIGN SYSTEMS"],
-            ["03", "NODE + CLOUD"],
-            ["04", "APPLIED AI"],
-          ].map(([n, label]) => (
-            <li
-              key={n}
-              data-anim="row"
-              className="border-b border-r border-border p-5 sm:p-6 lg:border-b-0"
-            >
-              <span className="label">{n}</span>
-              <p className="mt-6 font-mono text-xs tracking-wider uppercase sm:text-sm">{label}</p>
-            </li>
-          ))}
-        </ul>
       </div>
     </section>
   );

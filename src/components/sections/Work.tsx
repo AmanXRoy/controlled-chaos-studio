@@ -107,9 +107,9 @@ export function Work() {
                   decoding="async"
                   className="size-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0"
                 />
-                <span className="absolute right-3 bottom-3 flex items-center gap-2 border border-paper bg-background/80 px-2 py-1 font-mono text-[10px] tracking-widest uppercase">
+                {/* <span className="absolute right-3 bottom-3 flex items-center gap-2 border border-paper bg-background/80 px-2 py-1 font-mono text-[10px] tracking-widest uppercase">
                   VIEW <ArrowUpRight className="size-3 text-acid" aria-hidden />
-                </span>
+                </span> */}
               </div>
 
               <div className="mt-5 lg:flex lg:items-start lg:justify-between lg:gap-10">

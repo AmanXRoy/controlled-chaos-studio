@@ -12,9 +12,9 @@ type Entry = {
 
 const ENTRIES: Entry[] = [
   {
-    year: "2025",
-    role: "Frontend Engineer — AI Surfaces",
-    org: "Health Product Team",
+    year: "Present",
+    role: "Senior Software Developer",
+    org: "Healthorbit AI",
     stack: ["Angular", "TypeScript", "Node.js", "LLM APIs"],
     duties: [
       "Owned the clinician-facing triage console end to end",
@@ -24,9 +24,9 @@ const ENTRIES: Entry[] = [
     win: "Cut time-to-decision by 41% across 1.2k weekly cases.",
   },
   {
-    year: "2024",
-    role: "Senior Frontend Engineer",
-    org: "Enterprise Healthcare Platform",
+    year: "2025",
+    role: "Software Developer",
+    org: "Anviam Solutions",
     stack: ["Angular", "RxJS", "REST APIs", "AWS"],
     duties: [
       "Rebuilt the records data layer around cursor pagination",
@@ -36,21 +36,21 @@ const ENTRIES: Entry[] = [
     win: "List load 8.1s → 0.6s; retired the paper fallback process.",
   },
   {
-    year: "2023",
-    role: "Frontend Engineer / Design Systems",
-    org: "Multi-team Product Org",
-    stack: ["Angular", "React", "Tokens", "CI"],
+    year: "2024",
+    role: "Software Developer",
+    org: "Anviam Solutions",
+    stack: ["Angular", "RxJS", "REST APIs", "AWS"],
     duties: [
-      "Built a single token pipeline for two frameworks",
-      "Shipped shared a11y test suites gating every merge",
-      "Onboarded eleven product teams onto shared primitives",
+      "Rebuilt the records data layer around cursor pagination",
+      "Introduced an offline-tolerant optimistic write queue",
+      "Led performance budgets and bundle governance",
     ],
-    win: "72% fewer duplicate components, zero shipped a11y regressions.",
+    win: "List load 8.1s → 0.6s; retired the paper fallback process.",
   },
   {
     year: "2022",
     role: "Frontend Developer",
-    org: "Product Studio",
+    org: "Sandvok Softwares",
     stack: ["JavaScript", "Angular", "Git"],
     duties: [
       "Delivered client dashboards and internal tooling",
