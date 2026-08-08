@@ -69,6 +69,34 @@ export function Skills() {
                 aria-hidden
               >
                 {NODES.map((n) => (
+                  <line
+                    key={n.name}
+                    data-anim="line"
+                    x1="50"
+                    y1="50"
+                    x2={n.x}
+                    y2={n.y}
+                    vectorEffect="non-scaling-stroke"
+                    stroke={
+                      active && (active.name === n.name || active.related.includes(n.name))
+                        ? "var(--acid)"
+                        : "var(--grid-line)"
+                    }
+                    strokeWidth="1"
+                    className="transition-[stroke] duration-300"
+                  />
+                ))}
+              </svg>
+
+              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-center">
+                <span className="display block text-[7vw] leading-none lg:text-[3.4vw]">
+                  ENGINEER
+                  <span className="text-acid">ING</span>
+                </span>
+                <span className="label mt-2 block">CORE</span>
+              </div>
+
+              {NODES.map((n) => (
                 <span
                   key={n.name}
                   data-anim="node"
@@ -95,6 +123,7 @@ export function Skills() {
                   </button>
                 </span>
               ))}
+
             </div>
           </div>
 
