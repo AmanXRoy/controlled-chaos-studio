@@ -59,7 +59,7 @@ export function Hero() {
       <div className="relative px-5 sm:px-8 md:px-10">
         <h1 className="display text-[22vw] leading-[0.78] sm:text-[19vw] lg:text-[15vw]">
           <span data-anim="name-1" className="block">
-            AMN
+            AMAN
           </span>
           <span data-anim="name-2" className="block pl-[12vw] outline-type lg:pl-[22vw]">
             ROY
@@ -69,16 +69,11 @@ export function Hero() {
         <div className="mt-6 grid gap-6 lg:mt-8 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-7">
             <p className="display text-[10vw] leading-[0.85] sm:text-[7.5vw] lg:text-[5vw]">
-              <span data-anim="big" className="block">
+              <span data-anim="big" className="block text-acid">
                 FRONTEND
               </span>
               <span data-anim="big" className="block">
                 ENGINEER
-              </span>
-              <span className="mt-1 block overflow-hidden">
-                <span data-anim="shift" className="block text-acid">
-                  → FULL STACK
-                </span>
               </span>
             </p>
           </div>

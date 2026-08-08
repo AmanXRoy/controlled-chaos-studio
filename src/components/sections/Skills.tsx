@@ -19,9 +19,7 @@ const NODES: Node[] = [
   { name: "Next.js", x: 82, y: 76, meta: "APP ROUTER / SSR", level: "STRONG", related: ["React", "Node.js"] },
   { name: "Node.js", x: 50, y: 92, meta: "SERVICES / STREAMS", level: "GROWING", related: ["REST APIs", "Docker", "AWS"] },
   { name: "REST APIs", x: 18, y: 78, meta: "CONTRACT FIRST", level: "STRONG", related: ["Node.js", "Angular"] },
-  { name: "AWS", x: 7, y: 48, meta: "LAMBDA / S3 / CF", level: "GROWING", related: ["Docker", "Node.js"] },
-  { name: "Git", x: 33, y: 34, meta: "TRUNK / REVIEW", level: "EXPERT", related: ["Docker"] },
-  { name: "Docker", x: 68, y: 33, meta: "COMPOSE / CI", level: "GROWING", related: ["AWS", "Node.js"] },
+  { name: "Git", x: 33, y: 34, meta: "TRUNK / REVIEW", level: "EXPERT", related: [""] },
   { name: "AI", x: 66, y: 65, meta: "LLM UX / RAG", level: "EXPLORING", related: ["TypeScript", "Node.js"] },
 ];
 
@@ -111,13 +109,12 @@ export function Skills() {
                     onMouseLeave={() => setActive(null)}
                     onBlur={() => setActive(null)}
                     aria-label={`${n.name} — ${n.level}, ${n.meta}`}
-                    className={`block -translate-x-1/2 -translate-y-1/2 border bg-background px-2 py-1 font-mono text-[10px] whitespace-nowrap tracking-widest uppercase transition-all duration-300 sm:px-3 sm:text-xs ${
-                      active?.name === n.name
+                    className={`block -translate-x-1/2 -translate-y-1/2 border bg-background px-2 py-1 font-mono text-[10px] whitespace-nowrap tracking-widest uppercase transition-all duration-300 sm:px-3 sm:text-xs ${active?.name === n.name
                         ? "border-acid text-acid scale-125"
                         : isDim(n.name)
                           ? "border-border text-muted-foreground opacity-35"
                           : "border-border text-foreground"
-                    }`}
+                      }`}
                   >
                     {n.name}
                   </button>

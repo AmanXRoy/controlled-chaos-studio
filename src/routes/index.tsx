@@ -12,9 +12,9 @@ import { Exploring } from "@/components/sections/Exploring";
 import { Contact } from "@/components/sections/Contact";
 import { Footer } from "@/components/sections/Footer";
 
-const title = "AMN ROY — Frontend Engineer → Full Stack & AI";
+const title = "AMAN ROY — Frontend Engineer";
 const description =
-  "Portfolio of AMN ROY, an Angular-deep frontend engineer in India moving into full-stack systems and applied AI. Selected work, experience and case studies.";
+  "Portfolio of AMAN ROY, an Angular-deep frontend engineer in India moving into full-stack systems and applied AI. Selected work, experience and case studies.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -35,12 +35,12 @@ function Index() {
     <div className="grain min-h-screen">
       <SmoothScroll />
       <Cursor />
-      <Nav />
+      {/* <Nav /> */}
       <main>
         <Hero />
         <div className="label border-y border-border py-3">
           <Marquee
-            items={["ANGULAR", "TYPESCRIPT", "NODE.JS", "AWS", "APPLIED AI", "DESIGN SYSTEMS"]}
+            items={["HTML", "CSS", "JAVASCRIPT", "REACT", "NEXT.JS", "ANGULAR", "TYPESCRIPT", "NODE.JS", "DESIGN SYSTEMS"]}
             separator="/"
             speed="slow"
             accentEvery={4}
@@ -49,7 +49,7 @@ function Index() {
         <About />
         <Skills />
         <Experience />
-        <Work />
+        {/* <Work /> */}
         <Exploring />
         <Contact />
       </main>
