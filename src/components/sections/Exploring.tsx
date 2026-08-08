@@ -16,6 +16,7 @@ export function Exploring() {
       const bar = node.querySelector("[data-bar]");
       const val = node.querySelector<HTMLElement>("[data-val]");
       const target = Number(node.dataset["pct"] ?? 0);
+      const counter = { v: 0 };
       const tl = g.timeline({ scrollTrigger: { trigger: node, start: "top 85%" } });
       tl.from(node.querySelector("[data-name]"), {
         yPercent: 100,
@@ -25,14 +26,13 @@ export function Exploring() {
       })
         .fromTo(bar, { scaleX: 0 }, { scaleX: target / 100, duration: 1.3, ease: "expo.out" }, 0.1)
         .to(
-          { v: 0 },
+          counter,
           {
             v: target,
             duration: 1.3,
             ease: "expo.out",
-            onUpdate() {
-              const t = this.targets()[0] as { v: number };
-              if (val) val.textContent = `${Math.round(t.v)}%`;
+            onUpdate: () => {
+              if (val) val.textContent = `${Math.round(counter.v)}%`;
             },
           },
           0.1,

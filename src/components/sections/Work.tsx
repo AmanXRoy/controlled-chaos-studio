@@ -10,7 +10,7 @@ export function Work() {
 
     if (isDesktop()) {
       const distance = () => track.scrollWidth - window.innerWidth;
-      g.to(track, {
+      const horizontal = g.to(track, {
         x: () => -distance(),
         ease: "none",
         scrollTrigger: {
@@ -34,7 +34,7 @@ export function Work() {
             ease: "none",
             scrollTrigger: {
               trigger: img.closest("[data-card]") as HTMLElement,
-              containerAnimation: g.getTweensOf(track)[0],
+              containerAnimation: horizontal,
               start: "left right",
               end: "right left",
               scrub: true,
