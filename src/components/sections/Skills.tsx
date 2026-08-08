@@ -38,13 +38,7 @@ export function Skills() {
         duration: 0.8,
         ease: "expo.out",
         stagger: { amount: 0.6, from: "random" },
-        scrollTrigger: {
-          trigger: map,
-          start: "top 85%",
-          once: true,
-          onRefresh: (st) => console.log("DBG refresh", st.start, st.end, st.progress),
-          onEnter: () => console.log("DBG enter nodes"),
-        },
+        scrollTrigger: { trigger: map, start: "top 85%", once: true },
       });
       g.from(q("[data-anim='line']"), {
         opacity: 0,
