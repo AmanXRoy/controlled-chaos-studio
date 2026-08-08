@@ -30,22 +30,26 @@ export function Skills() {
 
   const scope = useGsapScope<HTMLElement>((el, g) => {
     const q = g.utils.selector(el);
-    g.from(q("[data-anim='node']"), {
-      opacity: 0,
-      scale: 0.6,
-      duration: 0.8,
-      ease: "expo.out",
-      stagger: { amount: 0.6, from: "random" },
-      scrollTrigger: { trigger: el, start: "top 70%" },
-    });
-    g.from(q("[data-anim='line']"), {
-      opacity: 0,
-      duration: 1,
-      stagger: 0.05,
-      scrollTrigger: { trigger: el, start: "top 70%" },
-    });
+    const map = q("[data-map]")[0] as HTMLElement | undefined;
+    if (map) {
+      g.from(q("[data-anim='node']"), {
+        opacity: 0,
+        scale: 0.6,
+        duration: 0.8,
+        ease: "expo.out",
+        stagger: { amount: 0.6, from: "random" },
+        scrollTrigger: { trigger: map, start: "top 85%", once: true },
+      });
+      g.from(q("[data-anim='line']"), {
+        opacity: 0,
+        duration: 1,
+        stagger: 0.05,
+        scrollTrigger: { trigger: map, start: "top 85%", once: true },
+      });
+    }
     revealOnScroll(q("[data-anim='hud']"), { stagger: 0.08 });
   });
+
 
   const isDim = (name: string) =>
     active !== null && active.name !== name && !active.related.includes(name);
