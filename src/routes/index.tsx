@@ -1,24 +1,59 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Nav } from "@/components/Nav";
+import { Cursor } from "@/components/Cursor";
+import { SmoothScroll } from "@/components/SmoothScroll";
+import { Marquee } from "@/components/Marquee";
+import { Hero } from "@/components/sections/Hero";
+import { About } from "@/components/sections/About";
+import { Skills } from "@/components/sections/Skills";
+import { Experience } from "@/components/sections/Experience";
+import { Work } from "@/components/sections/Work";
+import { Exploring } from "@/components/sections/Exploring";
+import { Contact } from "@/components/sections/Contact";
+import { Footer } from "@/components/sections/Footer";
 
-// No head() here: the home route inherits title/description/og/twitter from
-// __root.tsx, and ships no og:image so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
+const title = "AMN ROY — Frontend Engineer → Full Stack & AI";
+const description =
+  "Portfolio of AMN ROY, an Angular-deep frontend engineer in India moving into full-stack systems and applied AI. Selected work, experience and case studies.";
+
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title },
+      { name: "description", content: description },
+      { property: "og:title", content: title },
+      { property: "og:description", content: description },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
+    <div className="grain min-h-screen">
+      <SmoothScroll />
+      <Cursor />
+      <Nav />
+      <main>
+        <Hero />
+        <div className="label border-y border-border py-3">
+          <Marquee
+            items={["ANGULAR", "TYPESCRIPT", "NODE.JS", "AWS", "APPLIED AI", "DESIGN SYSTEMS"]}
+            separator="/"
+            speed="slow"
+            accentEvery={4}
+          />
+        </div>
+        <About />
+        <Skills />
+        <Experience />
+        <Work />
+        <Exploring />
+        <Contact />
+      </main>
+      <Footer />
     </div>
   );
 }
