@@ -140,14 +140,14 @@ function CaseStudy() {
 
         <section className="grid gap-12 px-5 py-20 sm:px-8 md:px-10 lg:grid-cols-2 lg:gap-20 lg:py-28">
           <div data-block>
-            <p className="label">THE PROBLEM</p>
+            <p className="label">01 / DIAGNOSIS</p>
             <h2 className="display mt-4 text-[9vw] leading-[0.9] lg:text-[3.4vw]">THE PROBLEM</h2>
             <p className="mt-6 font-mono text-sm leading-relaxed text-muted-foreground">
               {project.problem}
             </p>
           </div>
           <div data-block className="lg:pt-24">
-            <p className="label">THE SOLUTION</p>
+            <p className="label">02 / RESPONSE</p>
             <h2 className="display mt-4 text-[9vw] leading-[0.9] text-acid lg:text-[3.4vw]">
               THE SOLUTION
             </h2>

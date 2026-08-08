@@ -27,7 +27,7 @@ export function About() {
 
       <div className="px-5 sm:px-8 md:px-10">
         <div className="grid gap-10 lg:grid-cols-12">
-          <h2 className="display col-span-full text-[26vw] leading-[0.8] lg:col-span-5 lg:text-[13vw]">
+          <h2 className="display col-span-full text-[24vw] leading-[0.88] lg:col-span-5 lg:text-[12vw]">
             <span className="block">WHO</span>
             <span className="block pl-[6vw] outline-type lg:pl-[2vw]">AM</span>
             <span className="block text-acid">I?</span>
