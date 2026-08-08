@@ -61,7 +61,7 @@ export function Skills() {
       <div className="px-5 sm:px-8 md:px-10">
         <div className="grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-8">
-            <div className="relative aspect-square w-full grid-bg border border-border">
+            <div data-map className="relative aspect-square w-full grid-bg border border-border">
               <svg
                 className="absolute inset-0 size-full"
                 viewBox="0 0 100 100"
@@ -69,55 +69,31 @@ export function Skills() {
                 aria-hidden
               >
                 {NODES.map((n) => (
-                  <line
-                    key={n.name}
-                    data-anim="line"
-                    x1="50"
-                    y1="50"
-                    x2={n.x}
-                    y2={n.y}
-                    vectorEffect="non-scaling-stroke"
-                    stroke={
-                      active && (active.name === n.name || active.related.includes(n.name))
-                        ? "var(--acid)"
-                        : "var(--grid-line)"
-                    }
-                    strokeWidth="1"
-                    className="transition-[stroke] duration-300"
-                  />
-                ))}
-              </svg>
-
-              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-center">
-                <span className="display block text-[7vw] leading-none lg:text-[3.4vw]">
-                  ENGINEER
-                  <span className="text-acid">ING</span>
-                </span>
-                <span className="label mt-2 block">CORE</span>
-              </div>
-
-              {NODES.map((n) => (
-                <button
+                <span
                   key={n.name}
                   data-anim="node"
-                  data-cursor="INSPECT"
-                  type="button"
-                  onMouseEnter={() => setActive(n)}
-                  onFocus={() => setActive(n)}
-                  onMouseLeave={() => setActive(null)}
-                  onBlur={() => setActive(null)}
-                  aria-label={`${n.name} — ${n.level}, ${n.meta}`}
                   style={{ left: `${n.x}%`, top: `${n.y}%` }}
-                  className={`absolute -translate-x-1/2 -translate-y-1/2 border bg-background px-2 py-1 font-mono text-[10px] tracking-widest uppercase transition-all duration-300 sm:px-3 sm:text-xs ${
-                    active?.name === n.name
-                      ? "scale-125 border-acid text-acid"
-                      : isDim(n.name)
-                        ? "border-border text-muted-foreground opacity-35"
-                        : "border-border text-foreground"
-                  }`}
+                  className="absolute block"
                 >
-                  {n.name}
-                </button>
+                  <button
+                    data-cursor="INSPECT"
+                    type="button"
+                    onMouseEnter={() => setActive(n)}
+                    onFocus={() => setActive(n)}
+                    onMouseLeave={() => setActive(null)}
+                    onBlur={() => setActive(null)}
+                    aria-label={`${n.name} — ${n.level}, ${n.meta}`}
+                    className={`block -translate-x-1/2 -translate-y-1/2 border bg-background px-2 py-1 font-mono text-[10px] whitespace-nowrap tracking-widest uppercase transition-all duration-300 sm:px-3 sm:text-xs ${
+                      active?.name === n.name
+                        ? "border-acid text-acid scale-125"
+                        : isDim(n.name)
+                          ? "border-border text-muted-foreground opacity-35"
+                          : "border-border text-foreground"
+                    }`}
+                  >
+                    {n.name}
+                  </button>
+                </span>
               ))}
             </div>
           </div>
