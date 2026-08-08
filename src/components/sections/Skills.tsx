@@ -39,7 +39,6 @@ export function Skills() {
       scrollTrigger: { trigger: el, start: "top 70%" },
     });
     g.from(q("[data-anim='line']"), {
-      drawSVG: 0,
       opacity: 0,
       duration: 1,
       stagger: 0.05,
